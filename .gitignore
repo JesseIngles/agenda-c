@@ -1,0 +1,12 @@
+
+# Executables
+*.exe
+*.out
+
+# Object files
+*.o
+
+# Debug files
+*.pdb
+*.ilk
+*.dSYM/
